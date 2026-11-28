@@ -1,2 +1,10 @@
-print("E-Commerce Product Rating and Sentiment Explorer")
-print("Project setup successful!")
+import pandas as pd
+data = pd.read_csv("dataset/Womens Clothing E-Commerce Reviews.csv")
+print("First 5 rows:")
+print(data.head())
+print("\nDataset Information:")
+print(data.info())
+print("\nDataset Shape:")
+print(data.shape)
+print("\nMissing Values:")
+print(data.isnull().sum())
