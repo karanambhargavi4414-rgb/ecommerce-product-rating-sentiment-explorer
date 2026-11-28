@@ -20,7 +20,7 @@ A Python project to analyze e-commerce product ratings and customer reviews to u
 
 ## Project Structure
 
-```text
+
 ecommerce-product-rating-sentiment-explorer/
 │
 ├── dataset/
@@ -37,7 +37,7 @@ ecommerce-product-rating-sentiment-explorer/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-```
+
 
 ## Features
 - Data cleaning and preprocessing.
