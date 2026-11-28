@@ -119,3 +119,8 @@ if p_value < 0.05:
 else:
     print("There is no significant difference in review length across ratings.")
 print("\nANOVA Analysis Completed Successfully")
+# Save final dataset with all analysis columns
+data.to_csv("outputs/cleaned_reviews.csv", index=False)
+
+print("\nFinal Dataset Saved Successfully!")
+print(data.columns)
