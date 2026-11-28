@@ -1,14 +1,12 @@
 # E-Commerce Product Rating & Sentiment Explorer
 
 A Python project to analyze e-commerce product ratings and customer reviews to understand customer opinions.
-
 ## Objectives
 - Clean and analyze customer reviews.
 - Identify positive, negative, and neutral sentiments.
 - Analyze product ratings and review lengths.
 - Find frequently used words in reviews.
 - Visualize customer feedback.
-
 ## Technologies Used
 - Python
 - Pandas and NumPy
