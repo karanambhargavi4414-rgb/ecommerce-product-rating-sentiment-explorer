@@ -98,8 +98,12 @@ else:
 st.subheader("Customer Review Length Analysis")
 
 # Calculate the number of words in each review
-filtered_data["Review Length"] = filtered_data["Review Text"].astype(str).apply(
-    lambda text: len(text.split())
+filtered_data["Review Length"] = (
+    filtered_data["Review Text"]
+    .fillna("")
+    .astype(str)
+    .str.split()
+    .str.len()
 )
 # Display review length statistics
 col1, col2, col3 = st.columns(3)
