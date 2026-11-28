@@ -54,11 +54,17 @@ Women's E-Commerce Clothing Reviews dataset from Kaggle.
 ## How to Run
 
 **1. Install required libraries**
+
 pip install -r requirements.txt
+
 **2. Run the analysis**
+
 python3 main.py
+
 **3. Start the dashboard**
+
 streamlit run app.py
+
 ## Conclusion
 
 This project helps understand customer feedback through sentiment analysis, ratings, and visualizations. The interactive dashboard makes it easier to explore customer reviews.
