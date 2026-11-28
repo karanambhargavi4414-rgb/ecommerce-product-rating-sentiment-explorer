@@ -1,4 +1,5 @@
 import pandas as pd
+import re
 import nltk
 import matplotlib.pyplot as plt
 from wordcloud import WordCloud
@@ -17,10 +18,29 @@ print(data.isnull().sum())
 data = data.drop_duplicates()
 data = data.drop(columns=["Unnamed: 0"], errors="ignore")
 data["Review Text"] = data["Review Text"].fillna("")
-data["Title"] = data["Title"].fillna("")
+data["Title"] = data["Title"].fillna("No Title")
+data["Title"] = data["Title"].replace(
+    ["None", "nan", ""],
+    "No Title"
+)
 data = data.dropna(subset=["Rating"])
 data["Review Text"] = data["Review Text"].str.strip()
 data["Title"] = data["Title"].str.strip()
+# Regex Text Cleaning
+
+def clean_text(text):
+    text = str(text).lower()
+    text = re.sub(r'[^a-z\s]', '', text)
+    text = re.sub(r'\s+', ' ', text)
+    return text.strip()
+
+# Apply Regex cleaning to customer reviews
+data["Cleaned Review"] = data["Review Text"].apply(clean_text)
+
+print("\nOriginal and Cleaned Reviews:")
+print(data[["Review Text", "Cleaned Review"]].head())
+
+print("\nRegex Text Cleaning Completed Successfully!")
 data["Division Name"] = data["Division Name"].fillna("Unknown")
 data["Department Name"] = data["Department Name"].fillna("Unknown")
 data["Class Name"] = data["Class Name"].fillna("Unknown")
