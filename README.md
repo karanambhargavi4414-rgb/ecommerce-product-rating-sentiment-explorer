@@ -60,3 +60,8 @@ python3 main.py
 streamlit run app.py
 ## Conclusion
 This project helps understand customer feedback through sentiment analysis, ratings, and visualizations. The interactive dashboard makes it easier to explore customer reviews.
+## Live Demo
+
+You can access the deployed application here:
+
+[Click here to open E-Commerce Product Rating & Sentiment Explorer](https://ecommerce-appuct-rating-sentiment-explorer-yfgnkfy5etm6vmvkyr2.streamlit.app/)
